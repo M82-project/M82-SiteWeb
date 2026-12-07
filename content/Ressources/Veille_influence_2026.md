@@ -1,7 +1,6 @@
-
 ---
 title: "Veille influence et lutte informationnelle - 2026"
-date: 2026-12-95
+date: 2026-12-06
 author: Bertrand Boyer
 tags: [LMI,desinformation]
 ---
